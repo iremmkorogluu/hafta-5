@@ -1,0 +1,44 @@
+use bakkal1;
+go
+
+insert into  urunler (urun_id,urun_adi,urun_alis_fiyati,stok) values(3,'ddd'5,6,7)
+insert into  urunler (urun_id,urun_adi,urun_alis_fiyati,stok) values(3,'süt'9,77,66)
+insert into  urunler (urun_id,urun_adi,urun_alis_fiyati,stok) values(3,'çiko'65,43,21)
+insert into  urunler (urun_id,urun_adi,urun_alis_fiyati,stok) values(3,'bal'87,76,42)
+insert into  urunler (urun_id,urun_adi,urun_alis_fiyati,stok) values(3,'fındık'90,98,97)
+
+insert into  musteriler (musteri_id,musteri_adi,musteri_soyad,musteri_telefon,musteri_adres)  values (4,'aaa','bbb'76,'alibey')
+insert into  musteriler (musteri_id,musteri_adi,musteri_soyad,musteri_telefon,musteri_adres)  values (76,'hfhf''gsgs'96,'piri')
+insert into  musteriler (musteri_id,musteri_adi,musteri_soyad,musteri_telefon,musteri_adres)  values (54,'eren' 'hshs'78,'ututt')
+insert into  musteriler (musteri_id,musteri_adi,musteri_soyad,musteri_telefon,musteri_adres)  values (53 'jsjs''ksks' 54, 'lala')
+insert into  musteriler (musteri_id,musteri_adi,musteri_soyad,musteri_telefon,musteri_adres)  values (32 'lsls','tete' 74,'sasa')
+
+
+insert into  kategoriler (kategori_id,kategori_adi,kategori_kdv) values (7,'hhh',888)
+insert into  kategoriler (kategori_id,kategori_adi,kategori_kdv) values (99,'baba',53)
+insert into  kategoriler (kategori_id,kategori_adi,kategori_kdv) values (545,'mama',522)
+insert into  kategoriler (kategori_id,kategori_adi,kategori_kdv) values (71, 'nbnb' 747)
+insert into  kategoriler (kategori_id,kategori_adi,kategori_kdv) values (787 'keke',545)
+
+insert into  satislar (satıs_id,musteri_id,satıs_fiyatı,satis_tarihi) values (444,545,767,'klkl')
+insert into  satislar (satıs_id,musteri_id,satıs_fiyatı,satis_tarihi) values (477,787,434,'mnmn')
+insert into  satislar (satıs_id,musteri_id,satıs_fiyatı,satis_tarihi) values (423,434, 212,'yeye')
+
+
+insert into  alislar (alis_id, urun_id,tedarikçi_id,alis_fiyatı,alis_tarihi) values (656,434,323,989,'mayıs')
+insert into  alislar (alis_id, urun_id,tedarikçi_id,alis_fiyatı,alis_tarihi) values (5454,979,656,858,'nisan')
+insert into  alislar (alis_id, urun_id,tedarikçi_id,alis_fiyatı,alis_tarihi) values (8282,4242,323,212,'mart')
+
+insert into  tedarikçiler (tedarikci_id,tedarikci_adi,tedarikçi_adres) values (878,'ooo','kartal')
+insert into  tedarikçiler (tedarikci_id,tedarikci_adi,tedarikçi_adres) values (5454 'kkk','nbnb')
+insert into  tedarikçiler (tedarikci_id,tedarikci_adi,tedarikçi_adres) values (989 'gdgd', 'bbmm')
+
+irem köroğlu 
+
+
+
+
+
+
+
+
